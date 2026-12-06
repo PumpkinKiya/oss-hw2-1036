@@ -1,4 +1,3 @@
 project: oss-hw2-1036
 owner: parkjiho
-status: draft
-
+status: feature-1036
