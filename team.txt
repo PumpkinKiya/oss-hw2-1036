@@ -1,4 +1,3 @@
 project: oss-hw2-1036
 owner: parkjiho
-status: main-parkjiho
-
+status: merged-1036 by parkjiho
